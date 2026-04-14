@@ -1,0 +1,3495 @@
+[
+  {
+    "date": "2024-07-01",
+    "code": "AFF009",
+    "state": "TX",
+    "ftds": 6,
+    "registrations": 35
+  },
+  {
+    "date": "2024-07-03",
+    "code": "AFF014",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 28
+  },
+  {
+    "date": "2024-07-04",
+    "code": "AFF003",
+    "state": "NH",
+    "ftds": 1,
+    "registrations": 8
+  },
+  {
+    "date": "2024-07-04",
+    "code": "AFF007",
+    "state": "MA",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2024-07-05",
+    "code": "AFF003",
+    "state": "GA",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-07-05",
+    "code": "AFF008",
+    "state": "NE",
+    "ftds": 4,
+    "registrations": 37
+  },
+  {
+    "date": "2024-07-06",
+    "code": "AFF011",
+    "state": "NC",
+    "ftds": 4,
+    "registrations": 18
+  },
+  {
+    "date": "2024-07-07",
+    "code": "AFF002",
+    "state": "AL",
+    "ftds": 6,
+    "registrations": 23
+  },
+  {
+    "date": "2024-07-07",
+    "code": "AFF002",
+    "state": "OR",
+    "ftds": 6,
+    "registrations": 22
+  },
+  {
+    "date": "2024-07-08",
+    "code": "AFF001",
+    "state": "TX",
+    "ftds": 1,
+    "registrations": 17
+  },
+  {
+    "date": "2024-07-08",
+    "code": "AFF003",
+    "state": "VT",
+    "ftds": 2,
+    "registrations": 7
+  },
+  {
+    "date": "2024-07-08",
+    "code": "AFF004",
+    "state": "KS",
+    "ftds": 6,
+    "registrations": 26
+  },
+  {
+    "date": "2024-07-09",
+    "code": "AFF007",
+    "state": "LA",
+    "ftds": 0,
+    "registrations": 9
+  },
+  {
+    "date": "2024-07-09",
+    "code": "AFF012",
+    "state": "IA",
+    "ftds": 3,
+    "registrations": 26
+  },
+  {
+    "date": "2024-07-09",
+    "code": "AFF014",
+    "state": "KS",
+    "ftds": 1,
+    "registrations": 5
+  },
+  {
+    "date": "2024-07-10",
+    "code": "AFF002",
+    "state": "NE",
+    "ftds": 5,
+    "registrations": 38
+  },
+  {
+    "date": "2024-07-10",
+    "code": "AFF003",
+    "state": "MT",
+    "ftds": 0,
+    "registrations": 8
+  },
+  {
+    "date": "2024-07-10",
+    "code": "AFF008",
+    "state": "CA",
+    "ftds": 3,
+    "registrations": 16
+  },
+  {
+    "date": "2024-07-12",
+    "code": "AFF001",
+    "state": "CT",
+    "ftds": 6,
+    "registrations": 22
+  },
+  {
+    "date": "2024-07-12",
+    "code": "AFF005",
+    "state": "LA",
+    "ftds": 5,
+    "registrations": 16
+  },
+  {
+    "date": "2024-07-12",
+    "code": "AFF010",
+    "state": "MI",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-07-13",
+    "code": "AFF014",
+    "state": "CO",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-07-14",
+    "code": "AFF002",
+    "state": "NV",
+    "ftds": 5,
+    "registrations": 24
+  },
+  {
+    "date": "2024-07-14",
+    "code": "AFF002",
+    "state": "OR",
+    "ftds": 5,
+    "registrations": 27
+  },
+  {
+    "date": "2024-07-14",
+    "code": "AFF003",
+    "state": "VT",
+    "ftds": 2,
+    "registrations": 31
+  },
+  {
+    "date": "2024-07-14",
+    "code": "AFF007",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2024-07-14",
+    "code": "AFF012",
+    "state": "NY",
+    "ftds": 1,
+    "registrations": 22
+  },
+  {
+    "date": "2024-07-15",
+    "code": "AFF013",
+    "state": "CO",
+    "ftds": 3,
+    "registrations": 34
+  },
+  {
+    "date": "2024-07-17",
+    "code": "AFF004",
+    "state": "MT",
+    "ftds": 1,
+    "registrations": 5
+  },
+  {
+    "date": "2024-07-17",
+    "code": "AFF005",
+    "state": "MA",
+    "ftds": 4,
+    "registrations": 22
+  },
+  {
+    "date": "2024-07-17",
+    "code": "AFF008",
+    "state": "SC",
+    "ftds": 9,
+    "registrations": 30
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF003",
+    "state": "PA",
+    "ftds": 3,
+    "registrations": 24
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF004",
+    "state": "GA",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF005",
+    "state": "MI",
+    "ftds": 5,
+    "registrations": 20
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF009",
+    "state": "TX",
+    "ftds": 2,
+    "registrations": 16
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF009",
+    "state": "UT",
+    "ftds": 5,
+    "registrations": 22
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF011",
+    "state": "IL",
+    "ftds": 5,
+    "registrations": 23
+  },
+  {
+    "date": "2024-07-18",
+    "code": "AFF011",
+    "state": "VA",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2024-07-19",
+    "code": "AFF009",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 11
+  },
+  {
+    "date": "2024-07-20",
+    "code": "AFF010",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 16
+  },
+  {
+    "date": "2024-07-20",
+    "code": "AFF014",
+    "state": "IA",
+    "ftds": 6,
+    "registrations": 37
+  },
+  {
+    "date": "2024-07-21",
+    "code": "AFF004",
+    "state": "TX",
+    "ftds": 5,
+    "registrations": 20
+  },
+  {
+    "date": "2024-07-21",
+    "code": "AFF005",
+    "state": "NC",
+    "ftds": 8,
+    "registrations": 38
+  },
+  {
+    "date": "2024-07-21",
+    "code": "AFF005",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 12
+  },
+  {
+    "date": "2024-07-21",
+    "code": "AFF014",
+    "state": "GA",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-07-22",
+    "code": "AFF006",
+    "state": "NC",
+    "ftds": 0,
+    "registrations": 12
+  },
+  {
+    "date": "2024-07-22",
+    "code": "AFF006",
+    "state": "WA",
+    "ftds": 1,
+    "registrations": 24
+  },
+  {
+    "date": "2024-07-23",
+    "code": "AFF001",
+    "state": "IN",
+    "ftds": 9,
+    "registrations": 26
+  },
+  {
+    "date": "2024-07-23",
+    "code": "AFF003",
+    "state": "IL",
+    "ftds": 1,
+    "registrations": 21
+  },
+  {
+    "date": "2024-07-24",
+    "code": "AFF002",
+    "state": "WA",
+    "ftds": 8,
+    "registrations": 37
+  },
+  {
+    "date": "2024-07-24",
+    "code": "AFF003",
+    "state": "GA",
+    "ftds": 6,
+    "registrations": 26
+  },
+  {
+    "date": "2024-07-24",
+    "code": "AFF004",
+    "state": "NE",
+    "ftds": 10,
+    "registrations": 30
+  },
+  {
+    "date": "2024-07-24",
+    "code": "AFF011",
+    "state": "TX",
+    "ftds": 1,
+    "registrations": 16
+  },
+  {
+    "date": "2024-07-25",
+    "code": "AFF004",
+    "state": "TX",
+    "ftds": 5,
+    "registrations": 23
+  },
+  {
+    "date": "2024-07-25",
+    "code": "AFF007",
+    "state": "NC",
+    "ftds": 3,
+    "registrations": 25
+  },
+  {
+    "date": "2024-07-25",
+    "code": "AFF009",
+    "state": "MI",
+    "ftds": 4,
+    "registrations": 23
+  },
+  {
+    "date": "2024-07-26",
+    "code": "AFF011",
+    "state": "NY",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-07-26",
+    "code": "AFF014",
+    "state": "TX",
+    "ftds": 2,
+    "registrations": 29
+  },
+  {
+    "date": "2024-07-28",
+    "code": "AFF003",
+    "state": "GA",
+    "ftds": 2,
+    "registrations": 30
+  },
+  {
+    "date": "2024-07-28",
+    "code": "AFF003",
+    "state": "MI",
+    "ftds": 6,
+    "registrations": 38
+  },
+  {
+    "date": "2024-07-28",
+    "code": "AFF005",
+    "state": "VA",
+    "ftds": 5,
+    "registrations": 24
+  },
+  {
+    "date": "2024-07-29",
+    "code": "AFF001",
+    "state": "VT",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-07-29",
+    "code": "AFF013",
+    "state": "TX",
+    "ftds": 7,
+    "registrations": 32
+  },
+  {
+    "date": "2024-07-30",
+    "code": "AFF005",
+    "state": "VA",
+    "ftds": 1,
+    "registrations": 8
+  },
+  {
+    "date": "2024-07-30",
+    "code": "AFF009",
+    "state": "TX",
+    "ftds": 9,
+    "registrations": 35
+  },
+  {
+    "date": "2024-07-31",
+    "code": "AFF001",
+    "state": "MT",
+    "ftds": 2,
+    "registrations": 28
+  },
+  {
+    "date": "2024-07-31",
+    "code": "AFF002",
+    "state": "WA",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-07-31",
+    "code": "AFF010",
+    "state": "FL",
+    "ftds": 1,
+    "registrations": 21
+  },
+  {
+    "date": "2024-08-02",
+    "code": "AFF001",
+    "state": "IN",
+    "ftds": 7,
+    "registrations": 24
+  },
+  {
+    "date": "2024-08-02",
+    "code": "AFF012",
+    "state": "NM",
+    "ftds": 0,
+    "registrations": 14
+  },
+  {
+    "date": "2024-08-03",
+    "code": "AFF012",
+    "state": "NH",
+    "ftds": 5,
+    "registrations": 24
+  },
+  {
+    "date": "2024-08-04",
+    "code": "AFF003",
+    "state": "CO",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-08-05",
+    "code": "AFF003",
+    "state": "OR",
+    "ftds": 7,
+    "registrations": 36
+  },
+  {
+    "date": "2024-08-05",
+    "code": "AFF003",
+    "state": "VT",
+    "ftds": 5,
+    "registrations": 40
+  },
+  {
+    "date": "2024-08-05",
+    "code": "AFF010",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 35
+  },
+  {
+    "date": "2024-08-05",
+    "code": "AFF014",
+    "state": "IL",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-08-06",
+    "code": "AFF003",
+    "state": "MI",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-08-06",
+    "code": "AFF014",
+    "state": "NY",
+    "ftds": 1,
+    "registrations": 29
+  },
+  {
+    "date": "2024-08-07",
+    "code": "AFF001",
+    "state": "CT",
+    "ftds": 4,
+    "registrations": 18
+  },
+  {
+    "date": "2024-08-07",
+    "code": "AFF003",
+    "state": "FL",
+    "ftds": 2,
+    "registrations": 12
+  },
+  {
+    "date": "2024-08-07",
+    "code": "AFF003",
+    "state": "NV",
+    "ftds": 5,
+    "registrations": 27
+  },
+  {
+    "date": "2024-08-08",
+    "code": "AFF003",
+    "state": "SC",
+    "ftds": 0,
+    "registrations": 10
+  },
+  {
+    "date": "2024-08-09",
+    "code": "AFF001",
+    "state": "IL",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-08-09",
+    "code": "AFF003",
+    "state": "IL",
+    "ftds": 4,
+    "registrations": 39
+  },
+  {
+    "date": "2024-08-09",
+    "code": "AFF004",
+    "state": "PA",
+    "ftds": 2,
+    "registrations": 11
+  },
+  {
+    "date": "2024-08-09",
+    "code": "AFF006",
+    "state": "VT",
+    "ftds": 3,
+    "registrations": 19
+  },
+  {
+    "date": "2024-08-09",
+    "code": "AFF009",
+    "state": "UT",
+    "ftds": 2,
+    "registrations": 31
+  },
+  {
+    "date": "2024-08-10",
+    "code": "AFF004",
+    "state": "IN",
+    "ftds": 5,
+    "registrations": 21
+  },
+  {
+    "date": "2024-08-10",
+    "code": "AFF005",
+    "state": "AL",
+    "ftds": 5,
+    "registrations": 17
+  },
+  {
+    "date": "2024-08-10",
+    "code": "AFF009",
+    "state": "MI",
+    "ftds": 2,
+    "registrations": 22
+  },
+  {
+    "date": "2024-08-10",
+    "code": "AFF010",
+    "state": "TX",
+    "ftds": 5,
+    "registrations": 31
+  },
+  {
+    "date": "2024-08-10",
+    "code": "AFF013",
+    "state": "IA",
+    "ftds": 9,
+    "registrations": 37
+  },
+  {
+    "date": "2024-08-11",
+    "code": "AFF003",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 38
+  },
+  {
+    "date": "2024-08-11",
+    "code": "AFF003",
+    "state": "MI",
+    "ftds": 3,
+    "registrations": 33
+  },
+  {
+    "date": "2024-08-12",
+    "code": "AFF002",
+    "state": "IA",
+    "ftds": 2,
+    "registrations": 15
+  },
+  {
+    "date": "2024-08-12",
+    "code": "AFF004",
+    "state": "AL",
+    "ftds": 3,
+    "registrations": 25
+  },
+  {
+    "date": "2024-08-12",
+    "code": "AFF007",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 8
+  },
+  {
+    "date": "2024-08-12",
+    "code": "AFF012",
+    "state": "IN",
+    "ftds": 10,
+    "registrations": 39
+  },
+  {
+    "date": "2024-08-16",
+    "code": "AFF011",
+    "state": "WA",
+    "ftds": 1,
+    "registrations": 9
+  },
+  {
+    "date": "2024-08-17",
+    "code": "AFF006",
+    "state": "OH",
+    "ftds": 5,
+    "registrations": 32
+  },
+  {
+    "date": "2024-08-18",
+    "code": "AFF003",
+    "state": "KY",
+    "ftds": 1,
+    "registrations": 4
+  },
+  {
+    "date": "2024-08-18",
+    "code": "AFF008",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2024-08-18",
+    "code": "AFF011",
+    "state": "FL",
+    "ftds": 11,
+    "registrations": 32
+  },
+  {
+    "date": "2024-08-19",
+    "code": "AFF004",
+    "state": "NC",
+    "ftds": 12,
+    "registrations": 37
+  },
+  {
+    "date": "2024-08-20",
+    "code": "AFF002",
+    "state": "AZ",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2024-08-20",
+    "code": "AFF004",
+    "state": "TX",
+    "ftds": 2,
+    "registrations": 31
+  },
+  {
+    "date": "2024-08-20",
+    "code": "AFF005",
+    "state": "CO",
+    "ftds": 4,
+    "registrations": 35
+  },
+  {
+    "date": "2024-08-20",
+    "code": "AFF007",
+    "state": "NE",
+    "ftds": 5,
+    "registrations": 26
+  },
+  {
+    "date": "2024-08-21",
+    "code": "AFF001",
+    "state": "PA",
+    "ftds": 4,
+    "registrations": 13
+  },
+  {
+    "date": "2024-08-23",
+    "code": "AFF005",
+    "state": "PA",
+    "ftds": 8,
+    "registrations": 38
+  },
+  {
+    "date": "2024-08-24",
+    "code": "AFF007",
+    "state": "TX",
+    "ftds": 2,
+    "registrations": 21
+  },
+  {
+    "date": "2024-08-24",
+    "code": "AFF011",
+    "state": "CT",
+    "ftds": 2,
+    "registrations": 17
+  },
+  {
+    "date": "2024-08-25",
+    "code": "AFF005",
+    "state": "MI",
+    "ftds": 2,
+    "registrations": 15
+  },
+  {
+    "date": "2024-08-25",
+    "code": "AFF005",
+    "state": "OH",
+    "ftds": 4,
+    "registrations": 17
+  },
+  {
+    "date": "2024-08-25",
+    "code": "AFF007",
+    "state": "KY",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-08-25",
+    "code": "AFF011",
+    "state": "KS",
+    "ftds": 0,
+    "registrations": 7
+  },
+  {
+    "date": "2024-08-26",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-08-26",
+    "code": "AFF002",
+    "state": "NE",
+    "ftds": 2,
+    "registrations": 32
+  },
+  {
+    "date": "2024-08-26",
+    "code": "AFF004",
+    "state": "PA",
+    "ftds": 0,
+    "registrations": 11
+  },
+  {
+    "date": "2024-08-26",
+    "code": "AFF006",
+    "state": "GA",
+    "ftds": 3,
+    "registrations": 18
+  },
+  {
+    "date": "2024-08-28",
+    "code": "AFF007",
+    "state": "RI",
+    "ftds": 2,
+    "registrations": 23
+  },
+  {
+    "date": "2024-08-29",
+    "code": "AFF003",
+    "state": "PA",
+    "ftds": 9,
+    "registrations": 38
+  },
+  {
+    "date": "2024-08-29",
+    "code": "AFF004",
+    "state": "OH",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-08-29",
+    "code": "AFF004",
+    "state": "PA",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-08-29",
+    "code": "AFF005",
+    "state": "AZ",
+    "ftds": 12,
+    "registrations": 40
+  },
+  {
+    "date": "2024-08-29",
+    "code": "AFF014",
+    "state": "PA",
+    "ftds": 1,
+    "registrations": 27
+  },
+  {
+    "date": "2024-08-30",
+    "code": "AFF007",
+    "state": "IA",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-08-30",
+    "code": "AFF012",
+    "state": "MT",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-08-30",
+    "code": "AFF014",
+    "state": "FL",
+    "ftds": 3,
+    "registrations": 12
+  },
+  {
+    "date": "2024-08-31",
+    "code": "AFF002",
+    "state": "MO",
+    "ftds": 1,
+    "registrations": 8
+  },
+  {
+    "date": "2024-08-31",
+    "code": "AFF003",
+    "state": "WA",
+    "ftds": 9,
+    "registrations": 31
+  },
+  {
+    "date": "2024-08-31",
+    "code": "AFF007",
+    "state": "MA",
+    "ftds": 2,
+    "registrations": 12
+  },
+  {
+    "date": "2024-09-01",
+    "code": "AFF002",
+    "state": "NC",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-09-01",
+    "code": "AFF004",
+    "state": "IL",
+    "ftds": 1,
+    "registrations": 11
+  },
+  {
+    "date": "2024-09-01",
+    "code": "AFF005",
+    "state": "NJ",
+    "ftds": 1,
+    "registrations": 10
+  },
+  {
+    "date": "2024-09-02",
+    "code": "AFF001",
+    "state": "AZ",
+    "ftds": 2,
+    "registrations": 12
+  },
+  {
+    "date": "2024-09-02",
+    "code": "AFF002",
+    "state": "TN",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-09-02",
+    "code": "AFF009",
+    "state": "CA",
+    "ftds": 6,
+    "registrations": 23
+  },
+  {
+    "date": "2024-09-02",
+    "code": "AFF014",
+    "state": "CO",
+    "ftds": 2,
+    "registrations": 30
+  },
+  {
+    "date": "2024-09-03",
+    "code": "AFF015",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-09-05",
+    "code": "AFF004",
+    "state": "IA",
+    "ftds": 2,
+    "registrations": 14
+  },
+  {
+    "date": "2024-09-06",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 7,
+    "registrations": 39
+  },
+  {
+    "date": "2024-09-06",
+    "code": "AFF002",
+    "state": "VT",
+    "ftds": 7,
+    "registrations": 23
+  },
+  {
+    "date": "2024-09-06",
+    "code": "AFF004",
+    "state": "NY",
+    "ftds": 6,
+    "registrations": 26
+  },
+  {
+    "date": "2024-09-06",
+    "code": "AFF008",
+    "state": "PA",
+    "ftds": 8,
+    "registrations": 38
+  },
+  {
+    "date": "2024-09-06",
+    "code": "AFF009",
+    "state": "CA",
+    "ftds": 1,
+    "registrations": 11
+  },
+  {
+    "date": "2024-09-06",
+    "code": "AFF010",
+    "state": "LA",
+    "ftds": 4,
+    "registrations": 26
+  },
+  {
+    "date": "2024-09-08",
+    "code": "AFF002",
+    "state": "PA",
+    "ftds": 2,
+    "registrations": 33
+  },
+  {
+    "date": "2024-09-08",
+    "code": "AFF005",
+    "state": "TN",
+    "ftds": 10,
+    "registrations": 31
+  },
+  {
+    "date": "2024-09-08",
+    "code": "AFF008",
+    "state": "OH",
+    "ftds": 4,
+    "registrations": 36
+  },
+  {
+    "date": "2024-09-08",
+    "code": "AFF009",
+    "state": "PA",
+    "ftds": 6,
+    "registrations": 20
+  },
+  {
+    "date": "2024-09-08",
+    "code": "AFF013",
+    "state": "FL",
+    "ftds": 5,
+    "registrations": 17
+  },
+  {
+    "date": "2024-09-09",
+    "code": "AFF002",
+    "state": "WA",
+    "ftds": 2,
+    "registrations": 8
+  },
+  {
+    "date": "2024-09-09",
+    "code": "AFF011",
+    "state": "PA",
+    "ftds": 4,
+    "registrations": 27
+  },
+  {
+    "date": "2024-09-10",
+    "code": "AFF001",
+    "state": "OH",
+    "ftds": 2,
+    "registrations": 24
+  },
+  {
+    "date": "2024-09-10",
+    "code": "AFF009",
+    "state": "MT",
+    "ftds": 2,
+    "registrations": 14
+  },
+  {
+    "date": "2024-09-11",
+    "code": "AFF006",
+    "state": "NC",
+    "ftds": 6,
+    "registrations": 40
+  },
+  {
+    "date": "2024-09-12",
+    "code": "AFF001",
+    "state": "NC",
+    "ftds": 1,
+    "registrations": 6
+  },
+  {
+    "date": "2024-09-12",
+    "code": "AFF002",
+    "state": "OR",
+    "ftds": 1,
+    "registrations": 6
+  },
+  {
+    "date": "2024-09-12",
+    "code": "AFF003",
+    "state": "IN",
+    "ftds": 0,
+    "registrations": 8
+  },
+  {
+    "date": "2024-09-12",
+    "code": "AFF010",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 30
+  },
+  {
+    "date": "2024-09-12",
+    "code": "AFF013",
+    "state": "MO",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2024-09-14",
+    "code": "AFF002",
+    "state": "LA",
+    "ftds": 1,
+    "registrations": 12
+  },
+  {
+    "date": "2024-09-14",
+    "code": "AFF002",
+    "state": "WA",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-09-14",
+    "code": "AFF003",
+    "state": "OR",
+    "ftds": 2,
+    "registrations": 27
+  },
+  {
+    "date": "2024-09-15",
+    "code": "AFF013",
+    "state": "NY",
+    "ftds": 20,
+    "registrations": 71
+  },
+  {
+    "date": "2024-09-15",
+    "code": "AFF014",
+    "state": "FL",
+    "ftds": 3,
+    "registrations": 12
+  },
+  {
+    "date": "2024-09-16",
+    "code": "AFF001",
+    "state": "GA",
+    "ftds": 1,
+    "registrations": 8
+  },
+  {
+    "date": "2024-09-16",
+    "code": "AFF004",
+    "state": "NJ",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-09-16",
+    "code": "AFF005",
+    "state": "GA",
+    "ftds": 3,
+    "registrations": 26
+  },
+  {
+    "date": "2024-09-16",
+    "code": "AFF008",
+    "state": "MA",
+    "ftds": 0,
+    "registrations": 8
+  },
+  {
+    "date": "2024-09-16",
+    "code": "AFF009",
+    "state": "MD",
+    "ftds": 3,
+    "registrations": 18
+  },
+  {
+    "date": "2024-09-17",
+    "code": "AFF005",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 28
+  },
+  {
+    "date": "2024-09-17",
+    "code": "AFF009",
+    "state": "NY",
+    "ftds": 4,
+    "registrations": 24
+  },
+  {
+    "date": "2024-09-18",
+    "code": "AFF002",
+    "state": "VA",
+    "ftds": 2,
+    "registrations": 14
+  },
+  {
+    "date": "2024-09-18",
+    "code": "AFF007",
+    "state": "NC",
+    "ftds": 4,
+    "registrations": 25
+  },
+  {
+    "date": "2024-09-18",
+    "code": "AFF008",
+    "state": "OH",
+    "ftds": 2,
+    "registrations": 26
+  },
+  {
+    "date": "2024-09-19",
+    "code": "AFF003",
+    "state": "FL",
+    "ftds": 2,
+    "registrations": 21
+  },
+  {
+    "date": "2024-09-19",
+    "code": "AFF003",
+    "state": "NE",
+    "ftds": 9,
+    "registrations": 26
+  },
+  {
+    "date": "2024-09-19",
+    "code": "AFF005",
+    "state": "IA",
+    "ftds": 2,
+    "registrations": 17
+  },
+  {
+    "date": "2024-09-19",
+    "code": "AFF014",
+    "state": "OH",
+    "ftds": 5,
+    "registrations": 21
+  },
+  {
+    "date": "2024-09-20",
+    "code": "AFF008",
+    "state": "OH",
+    "ftds": 9,
+    "registrations": 32
+  },
+  {
+    "date": "2024-09-20",
+    "code": "AFF015",
+    "state": "NH",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2024-09-21",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 5,
+    "registrations": 21
+  },
+  {
+    "date": "2024-09-21",
+    "code": "AFF005",
+    "state": "MI",
+    "ftds": 7,
+    "registrations": 29
+  },
+  {
+    "date": "2024-09-21",
+    "code": "AFF014",
+    "state": "FL",
+    "ftds": 3,
+    "registrations": 16
+  },
+  {
+    "date": "2024-09-22",
+    "code": "AFF013",
+    "state": "PA",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-09-23",
+    "code": "AFF003",
+    "state": "CO",
+    "ftds": 4,
+    "registrations": 24
+  },
+  {
+    "date": "2024-09-23",
+    "code": "AFF005",
+    "state": "OH",
+    "ftds": 4,
+    "registrations": 32
+  },
+  {
+    "date": "2024-09-23",
+    "code": "AFF014",
+    "state": "NC",
+    "ftds": 5,
+    "registrations": 35
+  },
+  {
+    "date": "2024-09-24",
+    "code": "AFF001",
+    "state": "NY",
+    "ftds": 3,
+    "registrations": 10
+  },
+  {
+    "date": "2024-09-25",
+    "code": "AFF001",
+    "state": "NY",
+    "ftds": 4,
+    "registrations": 36
+  },
+  {
+    "date": "2024-09-25",
+    "code": "AFF011",
+    "state": "TX",
+    "ftds": 3,
+    "registrations": 25
+  },
+  {
+    "date": "2024-09-25",
+    "code": "AFF015",
+    "state": "PA",
+    "ftds": 3,
+    "registrations": 40
+  },
+  {
+    "date": "2024-09-26",
+    "code": "AFF002",
+    "state": "OH",
+    "ftds": 3,
+    "registrations": 17
+  },
+  {
+    "date": "2024-09-27",
+    "code": "AFF002",
+    "state": "TX",
+    "ftds": 8,
+    "registrations": 36
+  },
+  {
+    "date": "2024-09-27",
+    "code": "AFF004",
+    "state": "CT",
+    "ftds": 4,
+    "registrations": 24
+  },
+  {
+    "date": "2024-09-27",
+    "code": "AFF004",
+    "state": "NJ",
+    "ftds": 5,
+    "registrations": 35
+  },
+  {
+    "date": "2024-09-27",
+    "code": "AFF006",
+    "state": "MI",
+    "ftds": 1,
+    "registrations": 24
+  },
+  {
+    "date": "2024-09-28",
+    "code": "AFF001",
+    "state": "FL",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-09-28",
+    "code": "AFF001",
+    "state": "MA",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-09-29",
+    "code": "AFF001",
+    "state": "NM",
+    "ftds": 3,
+    "registrations": 33
+  },
+  {
+    "date": "2024-09-29",
+    "code": "AFF002",
+    "state": "NC",
+    "ftds": 4,
+    "registrations": 18
+  },
+  {
+    "date": "2024-09-29",
+    "code": "AFF003",
+    "state": "PA",
+    "ftds": 7,
+    "registrations": 25
+  },
+  {
+    "date": "2024-09-29",
+    "code": "AFF008",
+    "state": "MI",
+    "ftds": 4,
+    "registrations": 18
+  },
+  {
+    "date": "2024-09-29",
+    "code": "AFF012",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 22
+  },
+  {
+    "date": "2024-10-03",
+    "code": "AFF004",
+    "state": "MI",
+    "ftds": 1,
+    "registrations": 5
+  },
+  {
+    "date": "2024-10-04",
+    "code": "AFF003",
+    "state": "ME",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2024-10-04",
+    "code": "AFF003",
+    "state": "OR",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-10-04",
+    "code": "AFF007",
+    "state": "VT",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-10-05",
+    "code": "AFF001",
+    "state": "NJ",
+    "ftds": 5,
+    "registrations": 19
+  },
+  {
+    "date": "2024-10-05",
+    "code": "AFF002",
+    "state": "FL",
+    "ftds": 3,
+    "registrations": 12
+  },
+  {
+    "date": "2024-10-06",
+    "code": "AFF006",
+    "state": "OH",
+    "ftds": 3,
+    "registrations": 15
+  },
+  {
+    "date": "2024-10-06",
+    "code": "AFF007",
+    "state": "KY",
+    "ftds": 5,
+    "registrations": 37
+  },
+  {
+    "date": "2024-10-06",
+    "code": "AFF007",
+    "state": "MN",
+    "ftds": 4,
+    "registrations": 34
+  },
+  {
+    "date": "2024-10-06",
+    "code": "AFF008",
+    "state": "OH",
+    "ftds": 3,
+    "registrations": 16
+  },
+  {
+    "date": "2024-10-06",
+    "code": "AFF009",
+    "state": "OR",
+    "ftds": 2,
+    "registrations": 12
+  },
+  {
+    "date": "2024-10-07",
+    "code": "AFF014",
+    "state": "NY",
+    "ftds": 3,
+    "registrations": 27
+  },
+  {
+    "date": "2024-10-08",
+    "code": "AFF005",
+    "state": "PA",
+    "ftds": 5,
+    "registrations": 22
+  },
+  {
+    "date": "2024-10-08",
+    "code": "AFF007",
+    "state": "CO",
+    "ftds": 4,
+    "registrations": 17
+  },
+  {
+    "date": "2024-10-08",
+    "code": "AFF014",
+    "state": "MO",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2024-10-09",
+    "code": "AFF007",
+    "state": "NM",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-10-09",
+    "code": "AFF008",
+    "state": "OR",
+    "ftds": 4,
+    "registrations": 20
+  },
+  {
+    "date": "2024-10-10",
+    "code": "AFF002",
+    "state": "NC",
+    "ftds": 3,
+    "registrations": 20
+  },
+  {
+    "date": "2024-10-11",
+    "code": "AFF001",
+    "state": "FL",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-10-11",
+    "code": "AFF001",
+    "state": "NM",
+    "ftds": 3,
+    "registrations": 36
+  },
+  {
+    "date": "2024-10-11",
+    "code": "AFF009",
+    "state": "NC",
+    "ftds": 4,
+    "registrations": 24
+  },
+  {
+    "date": "2024-10-11",
+    "code": "AFF009",
+    "state": "WI",
+    "ftds": 5,
+    "registrations": 35
+  },
+  {
+    "date": "2024-10-11",
+    "code": "AFF010",
+    "state": "MI",
+    "ftds": 3,
+    "registrations": 25
+  },
+  {
+    "date": "2024-10-11",
+    "code": "AFF013",
+    "state": "PA",
+    "ftds": 2,
+    "registrations": 36
+  },
+  {
+    "date": "2024-10-12",
+    "code": "AFF001",
+    "state": "WA",
+    "ftds": 2,
+    "registrations": 21
+  },
+  {
+    "date": "2024-10-12",
+    "code": "AFF010",
+    "state": "NY",
+    "ftds": 3,
+    "registrations": 27
+  },
+  {
+    "date": "2024-10-13",
+    "code": "AFF004",
+    "state": "IA",
+    "ftds": 2,
+    "registrations": 7
+  },
+  {
+    "date": "2024-10-13",
+    "code": "AFF008",
+    "state": "OR",
+    "ftds": 3,
+    "registrations": 10
+  },
+  {
+    "date": "2024-10-14",
+    "code": "AFF004",
+    "state": "TX",
+    "ftds": 8,
+    "registrations": 28
+  },
+  {
+    "date": "2024-10-14",
+    "code": "AFF012",
+    "state": "NC",
+    "ftds": 2,
+    "registrations": 16
+  },
+  {
+    "date": "2024-10-15",
+    "code": "AFF001",
+    "state": "FL",
+    "ftds": 4,
+    "registrations": 27
+  },
+  {
+    "date": "2024-10-15",
+    "code": "AFF007",
+    "state": "NY",
+    "ftds": 4,
+    "registrations": 40
+  },
+  {
+    "date": "2024-10-16",
+    "code": "AFF002",
+    "state": "SC",
+    "ftds": 3,
+    "registrations": 13
+  },
+  {
+    "date": "2024-10-16",
+    "code": "AFF008",
+    "state": "PA",
+    "ftds": 7,
+    "registrations": 40
+  },
+  {
+    "date": "2024-10-17",
+    "code": "AFF001",
+    "state": "AZ",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2024-10-17",
+    "code": "AFF009",
+    "state": "IL",
+    "ftds": 9,
+    "registrations": 30
+  },
+  {
+    "date": "2024-10-17",
+    "code": "AFF013",
+    "state": "IL",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2024-10-18",
+    "code": "AFF002",
+    "state": "TX",
+    "ftds": 3,
+    "registrations": 30
+  },
+  {
+    "date": "2024-10-18",
+    "code": "AFF009",
+    "state": "CA",
+    "ftds": 8,
+    "registrations": 32
+  },
+  {
+    "date": "2024-10-19",
+    "code": "AFF001",
+    "state": "IL",
+    "ftds": 7,
+    "registrations": 38
+  },
+  {
+    "date": "2024-10-19",
+    "code": "AFF001",
+    "state": "PA",
+    "ftds": 2,
+    "registrations": 8
+  },
+  {
+    "date": "2024-10-19",
+    "code": "AFF010",
+    "state": "IA",
+    "ftds": 4,
+    "registrations": 39
+  },
+  {
+    "date": "2024-10-20",
+    "code": "AFF001",
+    "state": "VA",
+    "ftds": 4,
+    "registrations": 15
+  },
+  {
+    "date": "2024-10-22",
+    "code": "AFF001",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2024-10-22",
+    "code": "AFF003",
+    "state": "FL",
+    "ftds": 6,
+    "registrations": 38
+  },
+  {
+    "date": "2024-10-22",
+    "code": "AFF003",
+    "state": "TX",
+    "ftds": 1,
+    "registrations": 24
+  },
+  {
+    "date": "2024-10-22",
+    "code": "AFF004",
+    "state": "MI",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2024-10-22",
+    "code": "AFF004",
+    "state": "WI",
+    "ftds": 5,
+    "registrations": 38
+  },
+  {
+    "date": "2024-10-22",
+    "code": "AFF007",
+    "state": "OH",
+    "ftds": 6,
+    "registrations": 28
+  },
+  {
+    "date": "2024-10-24",
+    "code": "AFF002",
+    "state": "TX",
+    "ftds": 10,
+    "registrations": 29
+  },
+  {
+    "date": "2024-10-24",
+    "code": "AFF003",
+    "state": "FL",
+    "ftds": 0,
+    "registrations": 7
+  },
+  {
+    "date": "2024-10-25",
+    "code": "AFF001",
+    "state": "OK",
+    "ftds": 1,
+    "registrations": 10
+  },
+  {
+    "date": "2024-10-25",
+    "code": "AFF008",
+    "state": "TN",
+    "ftds": 2,
+    "registrations": 24
+  },
+  {
+    "date": "2024-10-26",
+    "code": "AFF003",
+    "state": "NC",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-10-27",
+    "code": "AFF003",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 5
+  },
+  {
+    "date": "2024-10-27",
+    "code": "AFF005",
+    "state": "CA",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-10-27",
+    "code": "AFF007",
+    "state": "NY",
+    "ftds": 3,
+    "registrations": 25
+  },
+  {
+    "date": "2024-10-27",
+    "code": "AFF009",
+    "state": "NV",
+    "ftds": 8,
+    "registrations": 36
+  },
+  {
+    "date": "2024-10-27",
+    "code": "AFF011",
+    "state": "IL",
+    "ftds": 5,
+    "registrations": 25
+  },
+  {
+    "date": "2024-10-28",
+    "code": "AFF001",
+    "state": "FL",
+    "ftds": 4,
+    "registrations": 15
+  },
+  {
+    "date": "2024-10-28",
+    "code": "AFF002",
+    "state": "WI",
+    "ftds": 8,
+    "registrations": 40
+  },
+  {
+    "date": "2024-10-28",
+    "code": "AFF006",
+    "state": "TX",
+    "ftds": 3,
+    "registrations": 20
+  },
+  {
+    "date": "2024-10-28",
+    "code": "AFF014",
+    "state": "OK",
+    "ftds": 1,
+    "registrations": 4
+  },
+  {
+    "date": "2024-10-28",
+    "code": "AFF015",
+    "state": "IL",
+    "ftds": 3,
+    "registrations": 35
+  },
+  {
+    "date": "2024-10-29",
+    "code": "AFF002",
+    "state": "FL",
+    "ftds": 4,
+    "registrations": 30
+  },
+  {
+    "date": "2024-10-29",
+    "code": "AFF005",
+    "state": "MI",
+    "ftds": 2,
+    "registrations": 22
+  },
+  {
+    "date": "2024-10-29",
+    "code": "AFF005",
+    "state": "NY",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-10-30",
+    "code": "AFF006",
+    "state": "FL",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-10-30",
+    "code": "AFF007",
+    "state": "FL",
+    "ftds": 3,
+    "registrations": 17
+  },
+  {
+    "date": "2024-10-30",
+    "code": "AFF008",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 5
+  },
+  {
+    "date": "2024-11-01",
+    "code": "AFF005",
+    "state": "FL",
+    "ftds": 5,
+    "registrations": 22
+  },
+  {
+    "date": "2024-11-01",
+    "code": "AFF012",
+    "state": "IL",
+    "ftds": 6,
+    "registrations": 22
+  },
+  {
+    "date": "2024-11-02",
+    "code": "AFF005",
+    "state": "GA",
+    "ftds": 8,
+    "registrations": 26
+  },
+  {
+    "date": "2024-11-03",
+    "code": "AFF001",
+    "state": "CO",
+    "ftds": 7,
+    "registrations": 24
+  },
+  {
+    "date": "2024-11-03",
+    "code": "AFF002",
+    "state": "CO",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2024-11-03",
+    "code": "AFF007",
+    "state": "PA",
+    "ftds": 4,
+    "registrations": 16
+  },
+  {
+    "date": "2024-11-03",
+    "code": "AFF014",
+    "state": "FL",
+    "ftds": 6,
+    "registrations": 29
+  },
+  {
+    "date": "2024-11-04",
+    "code": "AFF005",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 39
+  },
+  {
+    "date": "2024-11-04",
+    "code": "AFF007",
+    "state": "TX",
+    "ftds": 4,
+    "registrations": 31
+  },
+  {
+    "date": "2024-11-04",
+    "code": "AFF014",
+    "state": "IA",
+    "ftds": 2,
+    "registrations": 12
+  },
+  {
+    "date": "2024-11-05",
+    "code": "AFF004",
+    "state": "TX",
+    "ftds": 2,
+    "registrations": 30
+  },
+  {
+    "date": "2024-11-05",
+    "code": "AFF008",
+    "state": "MI",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-11-05",
+    "code": "AFF015",
+    "state": "NY",
+    "ftds": 4,
+    "registrations": 35
+  },
+  {
+    "date": "2024-11-07",
+    "code": "AFF004",
+    "state": "MN",
+    "ftds": 8,
+    "registrations": 38
+  },
+  {
+    "date": "2024-11-07",
+    "code": "AFF005",
+    "state": "TN",
+    "ftds": 6,
+    "registrations": 36
+  },
+  {
+    "date": "2024-11-07",
+    "code": "AFF007",
+    "state": "AZ",
+    "ftds": 3,
+    "registrations": 36
+  },
+  {
+    "date": "2024-11-07",
+    "code": "AFF013",
+    "state": "NE",
+    "ftds": 6,
+    "registrations": 35
+  },
+  {
+    "date": "2024-11-08",
+    "code": "AFF001",
+    "state": "ME",
+    "ftds": 3,
+    "registrations": 37
+  },
+  {
+    "date": "2024-11-08",
+    "code": "AFF001",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 12
+  },
+  {
+    "date": "2024-11-08",
+    "code": "AFF002",
+    "state": "CO",
+    "ftds": 3,
+    "registrations": 13
+  },
+  {
+    "date": "2024-11-08",
+    "code": "AFF005",
+    "state": "PA",
+    "ftds": 2,
+    "registrations": 11
+  },
+  {
+    "date": "2024-11-09",
+    "code": "AFF007",
+    "state": "CA",
+    "ftds": 5,
+    "registrations": 29
+  },
+  {
+    "date": "2024-11-10",
+    "code": "AFF002",
+    "state": "CA",
+    "ftds": 4,
+    "registrations": 16
+  },
+  {
+    "date": "2024-11-10",
+    "code": "AFF005",
+    "state": "CO",
+    "ftds": 1,
+    "registrations": 16
+  },
+  {
+    "date": "2024-11-10",
+    "code": "AFF005",
+    "state": "FL",
+    "ftds": 12,
+    "registrations": 39
+  },
+  {
+    "date": "2024-11-10",
+    "code": "AFF014",
+    "state": "CO",
+    "ftds": 1,
+    "registrations": 19
+  },
+  {
+    "date": "2024-11-10",
+    "code": "AFF015",
+    "state": "IL",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2024-11-11",
+    "code": "AFF004",
+    "state": "MI",
+    "ftds": 4,
+    "registrations": 29
+  },
+  {
+    "date": "2024-11-11",
+    "code": "AFF006",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 16
+  },
+  {
+    "date": "2024-11-12",
+    "code": "AFF006",
+    "state": "NE",
+    "ftds": 7,
+    "registrations": 33
+  },
+  {
+    "date": "2024-11-12",
+    "code": "AFF007",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 7
+  },
+  {
+    "date": "2024-11-13",
+    "code": "AFF002",
+    "state": "ME",
+    "ftds": 5,
+    "registrations": 27
+  },
+  {
+    "date": "2024-11-13",
+    "code": "AFF004",
+    "state": "MD",
+    "ftds": 5,
+    "registrations": 21
+  },
+  {
+    "date": "2024-11-13",
+    "code": "AFF004",
+    "state": "MI",
+    "ftds": 5,
+    "registrations": 36
+  },
+  {
+    "date": "2024-11-14",
+    "code": "AFF010",
+    "state": "GA",
+    "ftds": 2,
+    "registrations": 11
+  },
+  {
+    "date": "2024-11-15",
+    "code": "AFF002",
+    "state": "ME",
+    "ftds": 4,
+    "registrations": 30
+  },
+  {
+    "date": "2024-11-15",
+    "code": "AFF005",
+    "state": "CT",
+    "ftds": 2,
+    "registrations": 28
+  },
+  {
+    "date": "2024-11-15",
+    "code": "AFF011",
+    "state": "MO",
+    "ftds": 5,
+    "registrations": 30
+  },
+  {
+    "date": "2024-11-15",
+    "code": "AFF011",
+    "state": "OH",
+    "ftds": 1,
+    "registrations": 12
+  },
+  {
+    "date": "2024-11-16",
+    "code": "AFF001",
+    "state": "OR",
+    "ftds": 1,
+    "registrations": 21
+  },
+  {
+    "date": "2024-11-16",
+    "code": "AFF003",
+    "state": "RI",
+    "ftds": 0,
+    "registrations": 12
+  },
+  {
+    "date": "2024-11-16",
+    "code": "AFF013",
+    "state": "OR",
+    "ftds": 2,
+    "registrations": 34
+  },
+  {
+    "date": "2024-11-17",
+    "code": "AFF004",
+    "state": "SC",
+    "ftds": 3,
+    "registrations": 12
+  },
+  {
+    "date": "2024-11-17",
+    "code": "AFF005",
+    "state": "IL",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2024-11-17",
+    "code": "AFF010",
+    "state": "IN",
+    "ftds": 13,
+    "registrations": 40
+  },
+  {
+    "date": "2024-11-18",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 10,
+    "registrations": 35
+  },
+  {
+    "date": "2024-11-18",
+    "code": "AFF002",
+    "state": "UT",
+    "ftds": 3,
+    "registrations": 19
+  },
+  {
+    "date": "2024-11-19",
+    "code": "AFF001",
+    "state": "FL",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-11-19",
+    "code": "AFF002",
+    "state": "FL",
+    "ftds": 6,
+    "registrations": 27
+  },
+  {
+    "date": "2024-11-19",
+    "code": "AFF003",
+    "state": "CA",
+    "ftds": 5,
+    "registrations": 25
+  },
+  {
+    "date": "2024-11-19",
+    "code": "AFF003",
+    "state": "VT",
+    "ftds": 2,
+    "registrations": 7
+  },
+  {
+    "date": "2024-11-19",
+    "code": "AFF014",
+    "state": "VT",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-11-20",
+    "code": "AFF004",
+    "state": "CO",
+    "ftds": 4,
+    "registrations": 18
+  },
+  {
+    "date": "2024-11-21",
+    "code": "AFF003",
+    "state": "UT",
+    "ftds": 4,
+    "registrations": 40
+  },
+  {
+    "date": "2024-11-22",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 3,
+    "registrations": 35
+  },
+  {
+    "date": "2024-11-22",
+    "code": "AFF001",
+    "state": "SC",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-11-22",
+    "code": "AFF003",
+    "state": "MO",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-11-22",
+    "code": "AFF014",
+    "state": "OH",
+    "ftds": 1,
+    "registrations": 4
+  },
+  {
+    "date": "2024-11-23",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 9,
+    "registrations": 32
+  },
+  {
+    "date": "2024-11-23",
+    "code": "AFF001",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-11-23",
+    "code": "AFF003",
+    "state": "MI",
+    "ftds": 1,
+    "registrations": 8
+  },
+  {
+    "date": "2024-11-23",
+    "code": "AFF003",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 39
+  },
+  {
+    "date": "2024-11-23",
+    "code": "AFF007",
+    "state": "CA",
+    "ftds": 0,
+    "registrations": 4
+  },
+  {
+    "date": "2024-11-24",
+    "code": "AFF004",
+    "state": "MN",
+    "ftds": 3,
+    "registrations": 36
+  },
+  {
+    "date": "2024-11-27",
+    "code": "AFF002",
+    "state": "GA",
+    "ftds": 7,
+    "registrations": 30
+  },
+  {
+    "date": "2024-11-27",
+    "code": "AFF005",
+    "state": "NE",
+    "ftds": 3,
+    "registrations": 34
+  },
+  {
+    "date": "2024-11-27",
+    "code": "AFF007",
+    "state": "OH",
+    "ftds": 3,
+    "registrations": 21
+  },
+  {
+    "date": "2024-11-28",
+    "code": "AFF003",
+    "state": "RI",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2024-11-28",
+    "code": "AFF005",
+    "state": "IN",
+    "ftds": 8,
+    "registrations": 37
+  },
+  {
+    "date": "2024-11-28",
+    "code": "AFF007",
+    "state": "NJ",
+    "ftds": 5,
+    "registrations": 22
+  },
+  {
+    "date": "2024-11-29",
+    "code": "AFF001",
+    "state": "KY",
+    "ftds": 2,
+    "registrations": 33
+  },
+  {
+    "date": "2024-11-29",
+    "code": "AFF007",
+    "state": "FL",
+    "ftds": 2,
+    "registrations": 11
+  },
+  {
+    "date": "2024-11-30",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 22
+  },
+  {
+    "date": "2024-11-30",
+    "code": "AFF001",
+    "state": "IL",
+    "ftds": 3,
+    "registrations": 10
+  },
+  {
+    "date": "2024-11-30",
+    "code": "AFF006",
+    "state": "IL",
+    "ftds": 6,
+    "registrations": 30
+  },
+  {
+    "date": "2024-11-30",
+    "code": "AFF009",
+    "state": "TX",
+    "ftds": 3,
+    "registrations": 18
+  },
+  {
+    "date": "2024-12-01",
+    "code": "AFF001",
+    "state": "AL",
+    "ftds": 1,
+    "registrations": 14
+  },
+  {
+    "date": "2024-12-01",
+    "code": "AFF006",
+    "state": "OR",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2024-12-01",
+    "code": "AFF012",
+    "state": "CO",
+    "ftds": 10,
+    "registrations": 37
+  },
+  {
+    "date": "2024-12-03",
+    "code": "AFF005",
+    "state": "WA",
+    "ftds": 4,
+    "registrations": 14
+  },
+  {
+    "date": "2024-12-03",
+    "code": "AFF012",
+    "state": "GA",
+    "ftds": 1,
+    "registrations": 11
+  },
+  {
+    "date": "2024-12-04",
+    "code": "AFF002",
+    "state": "LA",
+    "ftds": 7,
+    "registrations": 24
+  },
+  {
+    "date": "2024-12-04",
+    "code": "AFF003",
+    "state": "PA",
+    "ftds": 3,
+    "registrations": 29
+  },
+  {
+    "date": "2024-12-04",
+    "code": "AFF010",
+    "state": "CA",
+    "ftds": 3,
+    "registrations": 14
+  },
+  {
+    "date": "2024-12-05",
+    "code": "AFF001",
+    "state": "OK",
+    "ftds": 4,
+    "registrations": 34
+  },
+  {
+    "date": "2024-12-05",
+    "code": "AFF006",
+    "state": "CA",
+    "ftds": 7,
+    "registrations": 33
+  },
+  {
+    "date": "2024-12-06",
+    "code": "AFF005",
+    "state": "TN",
+    "ftds": 1,
+    "registrations": 24
+  },
+  {
+    "date": "2024-12-06",
+    "code": "AFF015",
+    "state": "TX",
+    "ftds": 5,
+    "registrations": 24
+  },
+  {
+    "date": "2024-12-07",
+    "code": "AFF003",
+    "state": "TX",
+    "ftds": 2,
+    "registrations": 21
+  },
+  {
+    "date": "2024-12-08",
+    "code": "AFF003",
+    "state": "CA",
+    "ftds": 6,
+    "registrations": 20
+  },
+  {
+    "date": "2024-12-08",
+    "code": "AFF008",
+    "state": "CA",
+    "ftds": 5,
+    "registrations": 20
+  },
+  {
+    "date": "2024-12-09",
+    "code": "AFF007",
+    "state": "FL",
+    "ftds": 4,
+    "registrations": 25
+  },
+  {
+    "date": "2024-12-10",
+    "code": "AFF001",
+    "state": "NV",
+    "ftds": 3,
+    "registrations": 33
+  },
+  {
+    "date": "2024-12-10",
+    "code": "AFF007",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2024-12-11",
+    "code": "AFF001",
+    "state": "AZ",
+    "ftds": 2,
+    "registrations": 18
+  },
+  {
+    "date": "2024-12-12",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 9,
+    "registrations": 31
+  },
+  {
+    "date": "2024-12-12",
+    "code": "AFF001",
+    "state": "MI",
+    "ftds": 7,
+    "registrations": 30
+  },
+  {
+    "date": "2024-12-12",
+    "code": "AFF011",
+    "state": "NM",
+    "ftds": 4,
+    "registrations": 17
+  },
+  {
+    "date": "2024-12-13",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 6,
+    "registrations": 26
+  },
+  {
+    "date": "2024-12-13",
+    "code": "AFF004",
+    "state": "AL",
+    "ftds": 8,
+    "registrations": 27
+  },
+  {
+    "date": "2024-12-13",
+    "code": "AFF010",
+    "state": "MT",
+    "ftds": 8,
+    "registrations": 29
+  },
+  {
+    "date": "2024-12-14",
+    "code": "AFF004",
+    "state": "PA",
+    "ftds": 0,
+    "registrations": 10
+  },
+  {
+    "date": "2024-12-14",
+    "code": "AFF009",
+    "state": "NH",
+    "ftds": 3,
+    "registrations": 27
+  },
+  {
+    "date": "2024-12-14",
+    "code": "AFF015",
+    "state": "PA",
+    "ftds": 9,
+    "registrations": 36
+  },
+  {
+    "date": "2024-12-15",
+    "code": "AFF002",
+    "state": "CA",
+    "ftds": 8,
+    "registrations": 31
+  },
+  {
+    "date": "2024-12-16",
+    "code": "AFF002",
+    "state": "MD",
+    "ftds": 2,
+    "registrations": 22
+  },
+  {
+    "date": "2024-12-16",
+    "code": "AFF005",
+    "state": "GA",
+    "ftds": 1,
+    "registrations": 7
+  },
+  {
+    "date": "2024-12-16",
+    "code": "AFF013",
+    "state": "OH",
+    "ftds": 1,
+    "registrations": 18
+  },
+  {
+    "date": "2024-12-17",
+    "code": "AFF005",
+    "state": "MT",
+    "ftds": 7,
+    "registrations": 39
+  },
+  {
+    "date": "2024-12-17",
+    "code": "AFF012",
+    "state": "SC",
+    "ftds": 1,
+    "registrations": 10
+  },
+  {
+    "date": "2024-12-17",
+    "code": "AFF014",
+    "state": "CO",
+    "ftds": 4,
+    "registrations": 20
+  },
+  {
+    "date": "2024-12-18",
+    "code": "AFF003",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 15
+  },
+  {
+    "date": "2024-12-18",
+    "code": "AFF005",
+    "state": "IA",
+    "ftds": 6,
+    "registrations": 26
+  },
+  {
+    "date": "2024-12-19",
+    "code": "AFF005",
+    "state": "NE",
+    "ftds": 1,
+    "registrations": 24
+  },
+  {
+    "date": "2024-12-20",
+    "code": "AFF001",
+    "state": "WI",
+    "ftds": 6,
+    "registrations": 27
+  },
+  {
+    "date": "2024-12-20",
+    "code": "AFF010",
+    "state": "NC",
+    "ftds": 3,
+    "registrations": 17
+  },
+  {
+    "date": "2024-12-22",
+    "code": "AFF008",
+    "state": "CA",
+    "ftds": 9,
+    "registrations": 39
+  },
+  {
+    "date": "2024-12-23",
+    "code": "AFF001",
+    "state": "FL",
+    "ftds": 2,
+    "registrations": 10
+  },
+  {
+    "date": "2024-12-23",
+    "code": "AFF004",
+    "state": "NH",
+    "ftds": 1,
+    "registrations": 23
+  },
+  {
+    "date": "2024-12-23",
+    "code": "AFF005",
+    "state": "WI",
+    "ftds": 7,
+    "registrations": 31
+  },
+  {
+    "date": "2024-12-24",
+    "code": "AFF007",
+    "state": "MO",
+    "ftds": 1,
+    "registrations": 19
+  },
+  {
+    "date": "2024-12-25",
+    "code": "AFF003",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-12-26",
+    "code": "AFF006",
+    "state": "CO",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2024-12-27",
+    "code": "AFF003",
+    "state": "AZ",
+    "ftds": 3,
+    "registrations": 26
+  },
+  {
+    "date": "2024-12-27",
+    "code": "AFF005",
+    "state": "IL",
+    "ftds": 2,
+    "registrations": 20
+  },
+  {
+    "date": "2024-12-28",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 4,
+    "registrations": 15
+  },
+  {
+    "date": "2024-12-28",
+    "code": "AFF005",
+    "state": "GA",
+    "ftds": 5,
+    "registrations": 40
+  },
+  {
+    "date": "2024-12-29",
+    "code": "AFF001",
+    "state": "IN",
+    "ftds": 5,
+    "registrations": 36
+  },
+  {
+    "date": "2024-12-29",
+    "code": "AFF001",
+    "state": "NJ",
+    "ftds": 4,
+    "registrations": 35
+  },
+  {
+    "date": "2024-12-29",
+    "code": "AFF005",
+    "state": "WI",
+    "ftds": 6,
+    "registrations": 29
+  },
+  {
+    "date": "2024-12-29",
+    "code": "AFF006",
+    "state": "CT",
+    "ftds": 1,
+    "registrations": 18
+  },
+  {
+    "date": "2024-12-31",
+    "code": "AFF002",
+    "state": "CA",
+    "ftds": 9,
+    "registrations": 38
+  },
+  {
+    "date": "2025-01-01",
+    "code": "AFF001",
+    "state": "WA",
+    "ftds": 4,
+    "registrations": 19
+  },
+  {
+    "date": "2025-01-01",
+    "code": "AFF005",
+    "state": "NV",
+    "ftds": 7,
+    "registrations": 27
+  },
+  {
+    "date": "2025-01-01",
+    "code": "AFF015",
+    "state": "NY",
+    "ftds": 6,
+    "registrations": 22
+  },
+  {
+    "date": "2025-01-02",
+    "code": "AFF009",
+    "state": "WI",
+    "ftds": 8,
+    "registrations": 26
+  },
+  {
+    "date": "2025-01-02",
+    "code": "AFF014",
+    "state": "NC",
+    "ftds": 12,
+    "registrations": 39
+  },
+  {
+    "date": "2025-01-02",
+    "code": "AFF015",
+    "state": "NM",
+    "ftds": 7,
+    "registrations": 37
+  },
+  {
+    "date": "2025-01-03",
+    "code": "AFF007",
+    "state": "NV",
+    "ftds": 2,
+    "registrations": 28
+  },
+  {
+    "date": "2025-01-03",
+    "code": "AFF012",
+    "state": "IA",
+    "ftds": 6,
+    "registrations": 28
+  },
+  {
+    "date": "2025-01-04",
+    "code": "AFF006",
+    "state": "WA",
+    "ftds": 4,
+    "registrations": 18
+  },
+  {
+    "date": "2025-01-04",
+    "code": "AFF007",
+    "state": "IL",
+    "ftds": 6,
+    "registrations": 21
+  },
+  {
+    "date": "2025-01-04",
+    "code": "AFF012",
+    "state": "NJ",
+    "ftds": 3,
+    "registrations": 32
+  },
+  {
+    "date": "2025-01-05",
+    "code": "AFF011",
+    "state": "KS",
+    "ftds": 0,
+    "registrations": 9
+  },
+  {
+    "date": "2025-01-06",
+    "code": "AFF001",
+    "state": "MI",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2025-01-06",
+    "code": "AFF004",
+    "state": "RI",
+    "ftds": 1,
+    "registrations": 9
+  },
+  {
+    "date": "2025-01-06",
+    "code": "AFF005",
+    "state": "IL",
+    "ftds": 13,
+    "registrations": 38
+  },
+  {
+    "date": "2025-01-07",
+    "code": "AFF001",
+    "state": "MO",
+    "ftds": 8,
+    "registrations": 29
+  },
+  {
+    "date": "2025-01-07",
+    "code": "AFF005",
+    "state": "OH",
+    "ftds": 4,
+    "registrations": 25
+  },
+  {
+    "date": "2025-01-07",
+    "code": "AFF006",
+    "state": "TN",
+    "ftds": 5,
+    "registrations": 19
+  },
+  {
+    "date": "2025-01-07",
+    "code": "AFF009",
+    "state": "VA",
+    "ftds": 6,
+    "registrations": 35
+  },
+  {
+    "date": "2025-01-07",
+    "code": "AFF010",
+    "state": "FL",
+    "ftds": 6,
+    "registrations": 27
+  },
+  {
+    "date": "2025-01-08",
+    "code": "AFF006",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 23
+  },
+  {
+    "date": "2025-01-08",
+    "code": "AFF007",
+    "state": "MI",
+    "ftds": 6,
+    "registrations": 38
+  },
+  {
+    "date": "2025-01-09",
+    "code": "AFF001",
+    "state": "AL",
+    "ftds": 7,
+    "registrations": 30
+  },
+  {
+    "date": "2025-01-09",
+    "code": "AFF003",
+    "state": "TN",
+    "ftds": 5,
+    "registrations": 18
+  },
+  {
+    "date": "2025-01-09",
+    "code": "AFF006",
+    "state": "CA",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2025-01-10",
+    "code": "AFF008",
+    "state": "CA",
+    "ftds": 0,
+    "registrations": 6
+  },
+  {
+    "date": "2025-01-10",
+    "code": "AFF010",
+    "state": "OH",
+    "ftds": 3,
+    "registrations": 13
+  },
+  {
+    "date": "2025-01-10",
+    "code": "AFF015",
+    "state": "MI",
+    "ftds": 11,
+    "registrations": 40
+  },
+  {
+    "date": "2025-01-11",
+    "code": "AFF006",
+    "state": "PA",
+    "ftds": 0,
+    "registrations": 9
+  },
+  {
+    "date": "2025-01-11",
+    "code": "AFF007",
+    "state": "MI",
+    "ftds": 8,
+    "registrations": 37
+  },
+  {
+    "date": "2025-01-11",
+    "code": "AFF011",
+    "state": "NC",
+    "ftds": 0,
+    "registrations": 5
+  },
+  {
+    "date": "2025-01-12",
+    "code": "AFF002",
+    "state": "NE",
+    "ftds": 2,
+    "registrations": 7
+  },
+  {
+    "date": "2025-01-12",
+    "code": "AFF007",
+    "state": "FL",
+    "ftds": 4,
+    "registrations": 38
+  },
+  {
+    "date": "2025-01-12",
+    "code": "AFF007",
+    "state": "IL",
+    "ftds": 10,
+    "registrations": 40
+  },
+  {
+    "date": "2025-01-12",
+    "code": "AFF007",
+    "state": "ME",
+    "ftds": 1,
+    "registrations": 31
+  },
+  {
+    "date": "2025-01-12",
+    "code": "AFF011",
+    "state": "FL",
+    "ftds": 6,
+    "registrations": 31
+  },
+  {
+    "date": "2025-01-13",
+    "code": "AFF006",
+    "state": "FL",
+    "ftds": 5,
+    "registrations": 15
+  },
+  {
+    "date": "2025-01-13",
+    "code": "AFF007",
+    "state": "MA",
+    "ftds": 9,
+    "registrations": 40
+  },
+  {
+    "date": "2025-01-13",
+    "code": "AFF008",
+    "state": "KS",
+    "ftds": 1,
+    "registrations": 8
+  },
+  {
+    "date": "2025-01-14",
+    "code": "AFF002",
+    "state": "NY",
+    "ftds": 1,
+    "registrations": 17
+  },
+  {
+    "date": "2025-01-14",
+    "code": "AFF004",
+    "state": "TX",
+    "ftds": 9,
+    "registrations": 33
+  },
+  {
+    "date": "2025-01-14",
+    "code": "AFF007",
+    "state": "VA",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2025-01-14",
+    "code": "AFF008",
+    "state": "MT",
+    "ftds": 8,
+    "registrations": 30
+  },
+  {
+    "date": "2025-01-14",
+    "code": "AFF008",
+    "state": "RI",
+    "ftds": 2,
+    "registrations": 11
+  },
+  {
+    "date": "2025-01-14",
+    "code": "AFF015",
+    "state": "CA",
+    "ftds": 3,
+    "registrations": 28
+  },
+  {
+    "date": "2025-01-15",
+    "code": "AFF004",
+    "state": "KY",
+    "ftds": 1,
+    "registrations": 10
+  },
+  {
+    "date": "2025-01-16",
+    "code": "AFF006",
+    "state": "UT",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2025-01-17",
+    "code": "AFF005",
+    "state": "RI",
+    "ftds": 2,
+    "registrations": 27
+  },
+  {
+    "date": "2025-01-17",
+    "code": "AFF012",
+    "state": "MN",
+    "ftds": 3,
+    "registrations": 19
+  },
+  {
+    "date": "2025-01-18",
+    "code": "AFF006",
+    "state": "IL",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2025-01-18",
+    "code": "AFF009",
+    "state": "CA",
+    "ftds": 7,
+    "registrations": 25
+  },
+  {
+    "date": "2025-01-19",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 4,
+    "registrations": 26
+  },
+  {
+    "date": "2025-01-19",
+    "code": "AFF002",
+    "state": "FL",
+    "ftds": 0,
+    "registrations": 12
+  },
+  {
+    "date": "2025-01-19",
+    "code": "AFF004",
+    "state": "SC",
+    "ftds": 2,
+    "registrations": 9
+  },
+  {
+    "date": "2025-01-19",
+    "code": "AFF009",
+    "state": "MI",
+    "ftds": 2,
+    "registrations": 39
+  },
+  {
+    "date": "2025-01-19",
+    "code": "AFF010",
+    "state": "TX",
+    "ftds": 0,
+    "registrations": 3
+  },
+  {
+    "date": "2025-01-20",
+    "code": "AFF001",
+    "state": "IL",
+    "ftds": 3,
+    "registrations": 23
+  },
+  {
+    "date": "2025-01-20",
+    "code": "AFF004",
+    "state": "NJ",
+    "ftds": 6,
+    "registrations": 24
+  },
+  {
+    "date": "2025-01-20",
+    "code": "AFF014",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 23
+  },
+  {
+    "date": "2025-01-20",
+    "code": "AFF015",
+    "state": "OK",
+    "ftds": 0,
+    "registrations": 2
+  },
+  {
+    "date": "2025-01-21",
+    "code": "AFF006",
+    "state": "IL",
+    "ftds": 1,
+    "registrations": 6
+  },
+  {
+    "date": "2025-01-21",
+    "code": "AFF014",
+    "state": "CA",
+    "ftds": 1,
+    "registrations": 16
+  },
+  {
+    "date": "2025-01-22",
+    "code": "AFF007",
+    "state": "LA",
+    "ftds": 1,
+    "registrations": 6
+  },
+  {
+    "date": "2025-01-22",
+    "code": "AFF009",
+    "state": "NV",
+    "ftds": 1,
+    "registrations": 30
+  },
+  {
+    "date": "2025-01-22",
+    "code": "AFF010",
+    "state": "NC",
+    "ftds": 3,
+    "registrations": 11
+  },
+  {
+    "date": "2025-01-23",
+    "code": "AFF001",
+    "state": "OK",
+    "ftds": 6,
+    "registrations": 30
+  },
+  {
+    "date": "2025-01-23",
+    "code": "AFF005",
+    "state": "TX",
+    "ftds": 12,
+    "registrations": 36
+  },
+  {
+    "date": "2025-01-23",
+    "code": "AFF006",
+    "state": "OH",
+    "ftds": 2,
+    "registrations": 13
+  },
+  {
+    "date": "2025-01-23",
+    "code": "AFF008",
+    "state": "NV",
+    "ftds": 0,
+    "registrations": 1
+  },
+  {
+    "date": "2025-01-24",
+    "code": "AFF002",
+    "state": "CA",
+    "ftds": 1,
+    "registrations": 30
+  },
+  {
+    "date": "2025-01-24",
+    "code": "AFF007",
+    "state": "NC",
+    "ftds": 1,
+    "registrations": 13
+  },
+  {
+    "date": "2025-01-24",
+    "code": "AFF009",
+    "state": "WA",
+    "ftds": 5,
+    "registrations": 21
+  },
+  {
+    "date": "2025-01-24",
+    "code": "AFF015",
+    "state": "TN",
+    "ftds": 7,
+    "registrations": 22
+  },
+  {
+    "date": "2025-01-25",
+    "code": "AFF006",
+    "state": "WA",
+    "ftds": 1,
+    "registrations": 6
+  },
+  {
+    "date": "2025-01-26",
+    "code": "AFF008",
+    "state": "NY",
+    "ftds": 2,
+    "registrations": 36
+  },
+  {
+    "date": "2025-01-26",
+    "code": "AFF011",
+    "state": "GA",
+    "ftds": 2,
+    "registrations": 20
+  },
+  {
+    "date": "2025-01-27",
+    "code": "AFF005",
+    "state": "CA",
+    "ftds": 3,
+    "registrations": 14
+  },
+  {
+    "date": "2025-01-27",
+    "code": "AFF007",
+    "state": "CA",
+    "ftds": 3,
+    "registrations": 9
+  },
+  {
+    "date": "2025-01-27",
+    "code": "AFF008",
+    "state": "VT",
+    "ftds": 1,
+    "registrations": 24
+  },
+  {
+    "date": "2025-01-27",
+    "code": "AFF012",
+    "state": "TX",
+    "ftds": 1,
+    "registrations": 15
+  },
+  {
+    "date": "2025-01-28",
+    "code": "AFF005",
+    "state": "MD",
+    "ftds": 7,
+    "registrations": 27
+  },
+  {
+    "date": "2025-01-29",
+    "code": "AFF001",
+    "state": "CA",
+    "ftds": 2,
+    "registrations": 28
+  },
+  {
+    "date": "2025-01-29",
+    "code": "AFF001",
+    "state": "IL",
+    "ftds": 3,
+    "registrations": 29
+  },
+  {
+    "date": "2025-01-29",
+    "code": "AFF005",
+    "state": "IL",
+    "ftds": 1,
+    "registrations": 6
+  },
+  {
+    "date": "2025-01-29",
+    "code": "AFF005",
+    "state": "OH",
+    "ftds": 1,
+    "registrations": 10
+  },
+  {
+    "date": "2025-01-29",
+    "code": "AFF010",
+    "state": "OH",
+    "ftds": 2,
+    "registrations": 34
+  },
+  {
+    "date": "2025-01-29",
+    "code": "AFF012",
+    "state": "IN",
+    "ftds": 1,
+    "registrations": 16
+  },
+  {
+    "date": "2025-01-30",
+    "code": "AFF004",
+    "state": "NY",
+    "ftds": 3,
+    "registrations": 36
+  },
+  {
+    "date": "2025-01-30",
+    "code": "AFF005",
+    "state": "NH",
+    "ftds": 10,
+    "registrations": 35
+  },
+  {
+    "date": "2025-01-30",
+    "code": "AFF006",
+    "state": "NY",
+    "ftds": 8,
+    "registrations": 27
+  },
+  {
+    "date": "2025-01-30",
+    "code": "AFF009",
+    "state": "RI",
+    "ftds": 1,
+    "registrations": 23
+  }
+]
